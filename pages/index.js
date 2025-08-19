@@ -1,7 +1,5 @@
 
 import Head from 'next/head'
-import CrispChat from '../components/CrispChat'
-
 export default function Home() {
   return (
     <div className="min-h-screen bg-gray-50 text-gray-800 p-6 space-y-12">
@@ -9,9 +7,7 @@ export default function Home() {
         <title>A-One Business Growth Solutions</title>
         <meta name="description" content="Helping local businesses grow with data, strategy & smart tools." />
       </Head>
-      <CrispChat />
-
-      <header className="text-center">
+            <header className="text-center">
         <h1 className="text-4xl font-bold mb-2">A-One Business Growth Solutions</h1>
         <p className="text-lg">Helping Local Businesses Grow with Data, Strategy & Smart Tools</p>
       </header>
@@ -52,7 +48,6 @@ export default function Home() {
       <section id="portfolio" className="bg-white shadow-xl rounded-2xl p-6 max-w-4xl mx-auto">
         <h2 className="text-2xl font-semibold mb-4">🧰 Portfolio Snapshots</h2>
         <ul className="list-disc list-inside space-y-2">
-          <li><strong>Ambit Café:</strong> 2-week "Office Coffee" pilot with flyers & Google tracking</li>
           <li><strong>Retail Pharmacy:</strong> Visibility audit + foot traffic flyer campaign</li>
           <li><strong>Pet Grooming Studio:</strong> "Book Now" link setup with automated reminders</li>
         </ul>
